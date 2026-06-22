@@ -1,4 +1,4 @@
 {
-    "version":"1.0.0",
-    "firmware":"OTA.ino.bin"
+  "version": "1.0.0",
+  "firmware": "https://raw.githubusercontent.com/panchajanya3689/ESP32_OTA_TEST/main/OTA.ino.bin"
 }
